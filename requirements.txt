@@ -1,0 +1,6 @@
+# pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r requirements.txt
+numpy==1.16.2
+opencv-python==3.4.0.12
+SimpleITK==1.2.0
+torch==0.4.1
+torchvision==0.2.1
